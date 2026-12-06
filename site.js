@@ -1,0 +1,69 @@
+// arontranslate.com: the few things the pages do with script. Everything reads without it.
+(() => {
+  const nav = document.getElementById('nav');
+  if (nav) {
+    const edge = () => nav.classList.toggle('scrolled', scrollY > 8);
+    addEventListener('scroll', edge, {passive: true});
+    edge();
+  }
+
+  // Fade sections in as they scroll into view.
+  const rv = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), {threshold: .12});
+    rv.forEach(el => io.observe(el));
+  } else {
+    rv.forEach(el => el.classList.add('in'));
+  }
+
+  // The operator screenshots: one tab per language pair, turning by themselves until one is picked.
+  const tabs = [...document.querySelectorAll('.langtabs [role="tab"]')];
+  const shots = [...document.querySelectorAll('.shots img')];
+  if (tabs.length && shots.length === tabs.length) {
+    let cur = 0, auto = 0;
+    const show = (i, focus) => {
+      cur = i;
+      shots.forEach((im, k) => im.classList.toggle('on', k === i));
+      tabs.forEach((b, k) => { b.setAttribute('aria-selected', k === i); b.tabIndex = k === i ? 0 : -1; });
+      if (focus) tabs[i].focus();
+    };
+    const pick = (i, focus) => { clearInterval(auto); show((i + tabs.length) % tabs.length, focus); };
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      auto = setInterval(() => show((cur + 1) % tabs.length), 4500);
+    }
+    tabs.forEach((b, k) => {
+      b.addEventListener('click', () => pick(k));
+      b.addEventListener('keydown', e => {
+        const step = {ArrowRight: 1, ArrowLeft: -1}[e.key];
+        if (step) { e.preventDefault(); pick(cur + step, true); }
+      });
+    });
+    show(0);
+  }
+
+  // Find a language in the long tables.
+  document.querySelectorAll('.lang-find').forEach(f => f.addEventListener('input', () => {
+    const q = f.value.trim().toLowerCase();
+    f.nextElementSibling.querySelectorAll('tbody tr').forEach(tr =>
+      tr.hidden = !!q && !tr.firstElementChild.textContent.toLowerCase().includes(q));
+  }));
+
+  // The version line follows the latest release; the HTML holds the fallback.
+  const tag = document.querySelectorAll('[data-rel="tag"]'), date = document.querySelectorAll('[data-rel="date"]');
+  if (tag.length || date.length) {
+    fetch('https://api.github.com/repos/seekeroftruth27/aron-translate/releases/latest', {headers: {Accept: 'application/vnd.github+json'}})
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(rel => {
+        if (!rel.tag_name || !rel.published_at) return;
+        tag.forEach(el => el.textContent = rel.tag_name.replace(/^v/, ''));
+        const d = new Date(rel.published_at);
+        date.forEach(el => {
+          el.dateTime = rel.published_at.slice(0, 10);
+          el.textContent = d.toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC'});
+        });
+      })
+      .catch(() => {});
+  }
+})();
