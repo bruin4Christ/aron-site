@@ -3,249 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Church Translation Software — Live Sermon Captions | Áron</title>
-<meta name="description" content="Áron (Aron) is free software for live church translation: sermon captions on the screen, in ProPresenter and on phones, from 60 spoken languages into up to 150. No subscription. Bring your own keys and pay the providers directly, from about $0.15 an hour.">
+<title>Free Live Church Translation Software — Sermon Captions | Áron</title>
+<meta name="description" content="Free, open-source live church translation: sermon captions on the screen, in ProPresenter and on phones, in up to 150 languages. Bring your own keys, from $0.15 an hour.">
 <link rel="canonical" href="https://arontranslate.com/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arontranslate.com/">
 <meta property="og:site_name" content="Áron">
 <meta property="og:title" content="Áron — free live translation for church">
-<meta property="og:description" content="The best translation models. No markup. No middleman. The software is free; you pay the providers directly, from about $0.15 an hour.">
-<meta property="og:image" content="https://arontranslate.com/img/op-ro-en.png">
-<meta property="og:image:width" content="2560">
-<meta property="og:image:height" content="1768">
-<meta property="og:image:alt" content="Áron operator screen: a Romanian sermon captioned live in English">
+<meta property="og:description" content="The best translation models. No markup. No middleman. Free software: bring your own keys and pay the providers directly, from about $0.15 an hour.">
+<meta property="og:image" content="https://arontranslate.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Áron, free live translation for church: the best translation models, no markup, no middleman">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Áron — free live translation for church">
-<meta name="twitter:description" content="The best translation models. No markup. No middleman. Free software, from about $0.15 an hour.">
-<meta name="twitter:image" content="https://arontranslate.com/img/op-ro-en.png">
+<meta name="twitter:description" content="The best translation models. No markup. No middleman. Free software: bring your own keys, from about $0.15 an hour.">
+<meta name="twitter:image" content="https://arontranslate.com/img/og.png">
 <meta name="theme-color" content="#0d0f14">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0f14'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23e8b85c'%3E%C3%81%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="site.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Áron",
-  "alternateName": ["Aron", "Áron church translation"],
-  "description": "Free software for live church translation: speech in 60 languages captioned live in up to 150, on the screen, in ProPresenter and on phones, with optional spoken translation.",
+  "alternateName": ["Aron", "Áron church translation", "Aron Translate"],
+  "description": "Free, open-source software for live church translation: speech in 60 languages captioned live in up to 150, on the screen, in ProPresenter, on phones and on YouTube, with optional spoken translation. Bring your own API keys and pay the providers directly.",
   "url": "https://arontranslate.com/",
   "downloadUrl": "https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate.exe",
-  "image": "https://arontranslate.com/img/op-ro-en.png",
+  "softwareVersion": "3.0.0",
+  "releaseNotes": "https://github.com/seekeroftruth27/aron-translate/releases/tag/v3.0.0",
+  "image": "https://arontranslate.com/img/og.png",
   "screenshot": ["https://arontranslate.com/img/op-ro-en.png", "https://arontranslate.com/img/op-ko-en.png", "https://arontranslate.com/img/op-uk-en.png", "https://arontranslate.com/img/projector.png", "https://arontranslate.com/img/phone.png"],
   "applicationCategory": "MultimediaApplication",
-  "operatingSystem": "Windows 10, Windows 11, Linux",
+  "operatingSystem": "Windows 10, Windows 11, Linux, Raspberry Pi OS",
   "license": "https://opensource.org/licenses/MIT",
   "isAccessibleForFree": true,
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "featureList": [
+    "Live captions from 60 spoken languages into up to 150",
+    "Bilingual services: the direction switches by itself",
+    "Projector caption strip, ProPresenter web object or message",
+    "Captions and audio on phones, through the church website",
+    "YouTube live captions",
+    "Spoken translation, optionally in the preacher's own voice",
+    "Mutes itself for worship songs",
+    "Decision Router: a fast check on every line, hard lines redone by a stronger model",
+    "Bring your own keys: Soniox, OpenAI, Anthropic, Google Gemini, xAI, ElevenLabs"
+  ],
   "sameAs": ["https://github.com/seekeroftruth27/aron-translate"]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#0d0f14; --bg2:#141821; --card:#181d28; --line:#262c3a;
-  --ink:#eef0f5; --mute:#9aa3b5; --gold:#e8b85c; --gold2:#f3d08a; --accent:#7c8cff;
-  --radius:18px; --max:1120px;
-}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-img{display:block;max-width:100%;height:auto}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.12}
-
-/* nav */
-nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(13,15,20,.72);border-bottom:1px solid transparent;transition:border-color .3s}
-nav.scrolled{border-color:var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{font-family:Fraunces,serif;font-size:22px;font-weight:600;text-decoration:none}
-.brand span{color:var(--gold)}
-nav .links{display:flex;gap:22px;align-items:center;font-size:15px;color:var(--mute)}
-nav .links a{text-decoration:none;white-space:nowrap}
-nav .links a:hover{color:var(--ink)}
-@media (max-width:900px){nav .links .hide-md{display:none}}
-@media (max-width:640px){nav .links .hide-sm{display:none}}
-
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .15s,box-shadow .2s,background .2s}
-.btn.primary{background:var(--gold);color:#1b1406;box-shadow:0 6px 24px -6px rgba(232,184,92,.55)}
-.btn.primary:hover{transform:translateY(-1px);background:var(--gold2)}
-.btn.ghost{border:1px solid var(--line);color:var(--ink)}
-.btn.ghost:hover{border-color:var(--mute)}
-.btn.sm{padding:8px 16px;font-size:14px}
-
-/* hero */
-.hero{position:relative;padding:88px 0 40px;text-align:center;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:-30% -10% auto;height:640px;background:radial-gradient(ellipse at 50% 30%,rgba(232,184,92,.16),transparent 60%),radial-gradient(ellipse at 20% 60%,rgba(124,140,255,.12),transparent 55%);pointer-events:none}
-.eyebrow{display:inline-block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(232,184,92,.35);padding:6px 14px;border-radius:999px;margin-bottom:26px}
-.hero h1{font-size:clamp(40px,7vw,76px);max-width:900px;margin:0 auto}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.verse{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(17px,2vw,20px);color:var(--ink);opacity:.85;max-width:680px;margin:22px auto 0}
-.verse span{display:block;font-style:normal;font-family:Inter,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-top:6px}
-.hero p.lede{font-size:clamp(17px,2.2vw,21px);color:var(--mute);max-width:680px;margin:22px auto 34px}
-.hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.hero small{display:block;margin-top:16px;color:var(--mute);font-size:14px}
-
-/* the equation */
-.equation{margin:56px auto 0;display:grid;grid-template-columns:1fr auto 1fr auto 1.2fr;gap:14px;align-items:stretch;max-width:980px}
-.term{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;text-align:left}
-.term .big{font-family:Fraunces,serif;font-size:34px;font-weight:600;line-height:1}
-.term .lbl{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
-.term p{color:var(--mute);font-size:15px;margin-top:10px;line-height:1.45}
-.term.result{background:linear-gradient(160deg,rgba(232,184,92,.14),rgba(232,184,92,.03));border-color:rgba(232,184,92,.4)}
-.term.result .big{color:var(--gold)}
-.op{align-self:center;font-family:Fraunces,serif;font-size:34px;color:var(--mute)}
-@media (max-width:820px){.equation{grid-template-columns:1fr}.op{text-align:center;line-height:.6}}
-
-/* screenshot showcase */
-.show{padding:72px 0 24px}
-.frame{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2);box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.02)}
-.frame .bar{height:34px;display:flex;align-items:center;gap:7px;padding:0 14px;border-bottom:1px solid var(--line)}
-.frame .bar i{width:11px;height:11px;border-radius:50%;background:#2c3242}
-.frame .bar b{margin-left:10px;font:500 12px Inter;color:var(--mute)}
-.langtabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:18px}
-.langtabs button{font:500 14px Inter,sans-serif;color:var(--mute);background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
-.langtabs button:hover{color:var(--ink);border-color:var(--mute)}
-.langtabs button[aria-selected="true"]{color:#1b1406;background:var(--gold);border-color:var(--gold)}
-.shots{display:grid}
-.shots img{grid-area:1/1;width:100%;opacity:0;transition:opacity .6s ease}
-.shots img.on{opacity:1}
-.cap{text-align:center;color:var(--mute);font-size:15px;margin-top:16px}
-
-/* three screens */
-section{padding:80px 0}
-.sec-head{text-align:center;max-width:720px;margin:0 auto 48px}
-.sec-head h2{font-size:clamp(30px,4.4vw,46px)}
-.sec-head p{color:var(--mute);margin-top:14px;font-size:18px}
-.screens{display:grid;grid-template-columns:1.7fr 1fr;gap:22px;align-items:start}
-.screens .stack{display:grid;gap:22px}
-.screen-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-.screen-card h3{font-size:20px;margin:16px 4px 4px}
-.screen-card p{color:var(--mute);font-size:15px;margin:0 4px 4px}
-.projector{border-radius:10px;overflow:hidden;border:1px solid #000;aspect-ratio:21/9}
-.projector img{width:100%;height:100%;object-fit:cover;object-position:bottom}
-.phone{width:min(240px,70%);margin:0 auto;border-radius:30px;padding:9px;background:#05060a;border:1px solid var(--line);box-shadow:0 30px 60px -25px rgba(0,0,0,.8)}
-.phone div{border-radius:22px;overflow:hidden;aspect-ratio:9/16}
-.phone img{width:100%;height:100%;object-fit:cover;object-position:bottom}
-@media (max-width:820px){.screens{grid-template-columns:1fr}}
-
-/* features */
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.feat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
-.feat .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(232,184,92,.12);color:var(--gold);margin-bottom:16px}
-.feat h3{font-size:20px;margin-bottom:8px}
-.feat p{color:var(--mute);font-size:15px}
-@media (max-width:900px){.features{grid-template-columns:1fr 1fr}}
-@media (max-width:600px){.features{grid-template-columns:1fr}}
-
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.stat{padding:28px;border-radius:var(--radius);background:linear-gradient(160deg,rgba(124,140,255,.10),rgba(124,140,255,.02));border:1px solid rgba(124,140,255,.25)}
-.stat .big{font-family:Fraunces,serif;font-size:30px;font-weight:600;line-height:1.1;margin-bottom:10px}
-.stat p{color:var(--mute);font-size:15px}
-@media (max-width:820px){.stats{grid-template-columns:1fr}}
-
-/* languages */
-.lang-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
-.lang-card h3{font-size:22px;display:flex;align-items:baseline;gap:10px}
-.lang-card h3 span{font:600 15px Inter,sans-serif;color:var(--gold)}
-.lang-card>p{color:var(--mute);font-size:15px;margin:6px 0 14px}
-.lang-card p.lang-note{font-size:13px;margin:12px 0 0}
-.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.chips li{font-size:14px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
-.lang-pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
-.lang-find{width:100%;font:15px Inter,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin-bottom:10px}
-.lang-scroll{max-height:440px;overflow-y:auto;border-top:1px solid var(--line)}
-.lang-scroll table{width:100%;border-collapse:collapse;font-size:15px}
-.lang-scroll th,.lang-scroll td{padding:7px 0;border-bottom:1px solid var(--line);text-align:left}
-.lang-scroll thead th{position:sticky;top:0;background:var(--card);font:500 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);padding-top:10px}
-.lang-scroll thead th+th,.lang-scroll td{text-align:center;width:96px}
-.lang-scroll tbody th{font-weight:500}
-.lang-scroll td.y{color:var(--gold);font-weight:600}
-.lang-scroll td.n{color:var(--mute);opacity:.45}
-#languages .sec-head{max-width:880px}
-@media (max-width:820px){.lang-pair{grid-template-columns:1fr}.lang-card{padding:20px 16px}}
-
-/* four pillars */
-.pillars{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.pillar{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px}
-.pillar .kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
-.pillar h3{font-size:24px;margin-bottom:10px}
-.pillar p{color:var(--mute);font-size:15px}
-.pillar.latency{margin-top:18px}
-.pillar .figs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:6px}
-.pillar .figs .big{font-family:Fraunces,serif;font-size:44px;font-weight:600;line-height:1.1;color:var(--gold)}
-.pillar .figs p{margin-top:4px}
-.pillar p.fine{margin-top:14px;font-size:13px;opacity:.8}
-@media (max-width:820px){.pillars{grid-template-columns:1fr}}
-
-/* comparison table */
-.compare{max-width:900px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.compare table{width:100%;border-collapse:collapse;font-size:15px}
-.compare th,.compare td{padding:15px 20px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-.compare tr:last-child th,.compare tr:last-child td{border-bottom:0}
-.compare thead th{font:500 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
-.compare thead th.us{color:var(--gold)}
-.compare tbody th{font-weight:600;width:24%}
-.compare td.us{background:rgba(232,184,92,.06);color:var(--ink)}
-.compare td.them{color:var(--mute)}
-@media (max-width:640px){.compare th,.compare td{padding:12px 12px;font-size:14px}}
-
-/* pricing table */
-.price{max-width:760px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.price .row{display:flex;justify-content:space-between;gap:16px;padding:18px 26px;border-bottom:1px solid var(--line)}
-.price .row:last-child{border-bottom:0}
-.price .row span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
-.price .row small{display:block;color:var(--mute);font-size:14px;font-weight:400}
-.price .row.total{background:rgba(232,184,92,.08)}
-.price .row.total span:last-child{color:var(--gold)}
-.note{max-width:760px;margin:16px auto 0;text-align:center;color:var(--mute);font-size:14px}
-
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
-.step{padding:26px;border-radius:var(--radius);border:1px solid var(--line)}
-.step::before{counter-increment:s;content:counter(s);font-family:Fraunces,serif;font-size:42px;color:var(--gold);line-height:1;display:block;margin-bottom:12px}
-.step h3{font-size:20px;margin-bottom:6px}
-.step p{color:var(--mute);font-size:15px}
-.step code{background:var(--bg2);padding:2px 6px;border-radius:6px;font-size:13px}
-@media (max-width:820px){.steps{grid-template-columns:1fr}}
-
-.faq{max-width:780px;margin:0 auto;display:grid;gap:12px}
-.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 22px}
-.faq summary{cursor:pointer;list-style:none;font-weight:600;padding:16px 28px 16px 0;position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:0;top:12px;font-size:22px;color:var(--gold);transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{color:var(--mute);font-size:15px;padding:0 0 18px}
-
-/* closing */
-.closing{text-align:center;padding:100px 0 80px}
-.closing blockquote{font-family:Fraunces,serif;font-size:clamp(22px,3vw,30px);max-width:760px;margin:0 auto 10px;line-height:1.35}
-.closing cite{color:var(--mute);font-style:normal;font-size:15px}
-.closing .ctas{margin-top:36px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-#github .sec-head{margin-bottom:28px}
-#github .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-
-/* reveal on scroll */
-.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-</style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav id="nav"><div class="wrap">
-  <a class="brand" href="#">Á<span>r</span>on</a>
+<nav id="nav" aria-label="Main"><div class="wrap">
+  <a class="brand" href="./" aria-label="Áron home">Á<span>r</span>on</a>
   <div class="links">
-    <a class="hide-sm" href="#why">Why Áron</a>
-    <a class="hide-sm" href="#further">What's different</a>
+    <a class="hide-sm" href="#features">Features</a>
+    <a class="hide-sm" href="#byok">Bring your own keys</a>
+    <a class="hide-sm hide-md" href="#cost">Cost</a>
     <a class="hide-sm hide-md" href="#languages">Languages</a>
-    <a class="hide-sm" href="#cost">Cost</a>
-    <a class="hide-sm hide-md" href="#how">How it works</a>
+    <a class="hide-sm" href="#start">Get started</a>
     <a class="hide-sm" href="#faq">FAQ</a>
     <a class="hide-sm hide-md" href="https://github.com/seekeroftruth27/aron-translate">GitHub</a>
     <a class="btn primary sm" href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate.exe" download>Download</a>
@@ -253,25 +78,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <span class="eyebrow">Free live translation for churches</span>
-  <h1>The best translation models.<br><em>No markup. No middleman.</em></h1>
+  <span class="eyebrow">Free live church translation</span>
+  <h1>The best translation models.<br><em><span>No markup.</span> <span>No middleman.</span></em></h1>
   <p class="verse">“He shall speak for you to the people, and he shall be your mouth.” <span>Exodus 4:16</span></p>
-  <p class="lede">Áron is free software that captions your service live, in your congregation's language. You connect it to top professional speech and AI models with your own keys and pay those companies directly. There's no subscription and no markup.</p>
+  <p class="lede">Áron captions your service live in your congregation's language: on the big screen, in ProPresenter, on phones and in headphones. The software is free and open source. <b>You bring your own keys</b> to the speech and AI providers, and they bill you directly at their list price.</p>
   <div class="ctas">
-    <a class="btn primary" href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate.exe" download>Download for Windows</a>
+    <a class="btn primary" href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>Download for Windows</a>
     <a class="btn ghost" href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate-linux-x86_64.tar.gz" download>Download for Linux</a>
-    <a class="btn ghost" href="#cost">See what it costs</a>
+    <a class="btn ghost" href="#byok">How BYOK works</a>
   </div>
-  <small>Free and open source (MIT) · Windows 10/11 and Linux (also <a href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate-linux-arm64.tar.gz" download>Raspberry Pi</a>) · from about $0.15 an hour</small>
+  <small class="meta"><a class="release" href="https://github.com/seekeroftruth27/aron-translate/releases/latest"><i></i><span>Version <span data-rel="tag">3.0.0</span>, <time data-rel="date" datetime="2026-12-01">December 1, 2026</time></span></a> · MIT licence · Windows 10/11, Linux and <a href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate-linux-arm64.tar.gz" download>Raspberry Pi</a></small>
 
-  <div class="equation rv">
-    <div class="term"><div class="lbl">The software</div><div class="big">$0</div><p>Áron is free. No seats, no plans, no account with us.</p></div>
-    <div class="op">+</div>
-    <div class="term"><div class="lbl">The models</div><div class="big">List price</div><p>Soniox, Claude, GPT, Gemini, ElevenLabs. You pay the provider directly, by the hour or by the word.</p></div>
-    <div class="op">=</div>
-    <div class="term result"><div class="lbl">Your Sunday</div><div class="big">≈ $0.15/hr</div><p>Professional live captions for the cost of the speech recognition. Add AI translation or a spoken voice only if you want them.</p></div>
-  </div>
+  <dl class="specs rv" aria-label="Performance">
+    <div><dt>2.3<small> s</small></dt><dd>from a spoken word to the screen, typically. 9 words in 10 within 4 s.</dd></div>
+    <div><dt>150</dt><dd>caption languages, from 60 it can hear and tell apart by itself</dd></div>
+    <div><dt>88</dt><dd>languages it can also speak aloud, for headphones or a side room</dd></div>
+    <div><dt>$0.15<small>/hr</small></dt><dd>to start, paid to the provider. The software costs nothing.</dd></div>
+  </dl>
+  <p class="specs-note">Speed measured on a recorded service with the Decision Router on and Claude Haiku translating. Prices are the providers' list prices.</p>
 </div></header>
+
+<main id="main">
 
 <div class="show"><div class="wrap rv">
   <div class="langtabs" role="tablist" aria-label="Language examples">
@@ -284,57 +111,164 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="frame">
     <div class="bar"><i></i><i></i><i></i><b>Áron — operator</b></div>
     <div class="shots">
-      <img class="on" src="img/op-ro-en.png" alt="Áron operator screen: a Romanian sermon captioned live in English" width="2560" height="1138">
-      <img src="img/op-ko-en.png" alt="Áron operator screen: a Korean sermon captioned live in English" width="2560" height="1138" loading="lazy">
-      <img src="img/op-uk-en.png" alt="Áron operator screen: a Ukrainian sermon captioned live in English" width="2560" height="1138" loading="lazy">
-      <img src="img/op-en-es.png" alt="Áron operator screen: an English sermon captioned live in Spanish" width="2560" height="1138" loading="lazy">
-      <img src="img/op-en-zh.png" alt="Áron operator screen: an English sermon captioned live in Chinese" width="2560" height="1138" loading="lazy">
+      <img class="on" src="img/op-ro-en.webp" alt="Áron operator screen: a Romanian sermon captioned live in English" width="2560" height="1138">
+      <img src="img/op-ko-en.webp" alt="Áron operator screen: a Korean sermon captioned live in English" width="2560" height="1138" loading="lazy">
+      <img src="img/op-uk-en.webp" alt="Áron operator screen: a Ukrainian sermon captioned live in English" width="2560" height="1138" loading="lazy">
+      <img src="img/op-en-es.webp" alt="Áron operator screen: an English sermon captioned live in Spanish" width="2560" height="1138" loading="lazy">
+      <img src="img/op-en-zh.webp" alt="Áron operator screen: an English sermon captioned live in Chinese" width="2560" height="1138" loading="lazy">
     </div>
   </div>
   <p class="cap">The operator screen: what's said on the left, the translation on the right, as it happens.</p>
 </div></div>
 
-<section><div class="wrap">
+<section id="screens"><div class="wrap">
   <div class="sec-head rv">
+    <span class="kicker">Every screen</span>
     <h2>One sermon, every screen</h2>
-    <p>The same live translation goes to the big screen, to ProPresenter, and to phones in the pews or at home.</p>
+    <p>The same live translation goes to the big screen, ProPresenter, phones, your livestream and headphones. Each gets its captions on a queue of its own, so a slow website never holds up the projector.</p>
   </div>
   <div class="screens">
     <div class="screen-card rv">
-      <div class="projector"><img src="img/projector.png" alt="Projector caption strip: white text on black at the bottom of the screen"></div>
+      <div class="projector"><img src="img/projector.webp" alt="Projector caption strip: white text on black at the bottom of the screen" width="2560" height="1440" loading="lazy"></div>
       <h3>On the wall</h3>
-      <p>A clean caption strip for the auditorium screen, or straight into ProPresenter as a web object or message.</p>
+      <p>A clean caption strip for the auditorium screen: two or three lines that type themselves in as the preacher speaks.</p>
     </div>
     <div class="screen-card rv">
-      <div class="phone"><div><img src="img/phone.png" alt="Phone caption page showing the translation as it arrives"></div></div>
+      <div class="phone"><div><img src="img/phone.webp" alt="Phone caption page showing the translation as it arrives" width="1170" height="2280" loading="lazy"></div></div>
       <h3>On every phone</h3>
-      <p>Put a QR code in the bulletin. People follow along on their own phones, with optional audio.</p>
+      <p>Put a QR code in the bulletin. People follow along on their own phones, in the room or at home, with optional audio.</p>
+    </div>
+  </div>
+  <div class="outs">
+    <div class="screen-card rv"><h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>ProPresenter</h3><p>As a web object, or sent straight into a ProPresenter message.</p></div>
+    <div class="screen-card rv"><h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></span>Your livestream</h3><p>Live captions on your YouTube stream, timed to the words, in the language you choose.</p></div>
+    <div class="screen-card rv"><h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></span>Headphones</h3><p>The spoken translation, sent to a sound card that feeds your assistive-listening system or a side room.</p></div>
+  </div>
+</div></section>
+
+<section id="features" class="band"><div class="wrap">
+  <div class="sec-head rv">
+    <span class="kicker">Features</span>
+    <h2>Built for a church service</h2>
+  </div>
+  <div class="features">
+    <div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+      <h3>Hears 60 languages</h3><p>It works out which language is spoken, by itself, and captions it in up to <a href="#languages">150</a>. In a bilingual service it flips direction whenever the speaker changes language.</p></div>
+    <div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><path d="M3 3l18 18"/></svg></div>
+      <h3>Quiet for the songs <span class="badge">Only in Áron</span></h3><p>It hears when the worship team starts and mutes itself, so no lyrics turn into prose on the wall and nothing is billed. When the preacher speaks again, the captions come back by themselves. An experimental mode does the same for communal prayer.</p></div>
+    <div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M17 8a4 4 0 0 1 0 6M20 5a8 8 0 0 1 0 12"/></svg></div>
+      <h3>The preacher's voice, live <span class="badge">Only in Áron</span></h3><p>Spoken translation in a natural voice or, with their permission, the preacher's own, during the service itself. Elsewhere the preacher's voice comes only as a dubbed replay, hours later.</p></div>
+    <div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M12 7v6M9 10h6"/></svg></div>
+      <h3>Knows Scripture</h3><p>Verses come out as Scripture, and names, books and references as the preacher said them. Mis-hears and uncouth words are caught before they reach the wall, while strong Scripture language is still translated faithfully.</p></div>
+    <div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg></div>
+      <h3>Keeps the whole service</h3><p>Afterwards, download the spoken translation as one MP3 with subtitles timed to it, a side-by-side transcript, and a record of every line: who translated it, and why.</p></div>
+    <div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div>
+      <h3>You stay in charge</h3><p>One row of buttons runs the service: mute for a song, clear a wrong line off the wall, fix a caption by hand. A light for each part shows how it's doing, and the corner shows what the service has cost so far.</p></div>
+  </div>
+</div></section>
+
+<section id="quality"><div class="wrap">
+  <div class="sec-head rv">
+    <span class="kicker">Speed and accuracy</span>
+    <h2>Fast where it can be, careful where it counts</h2>
+    <p>Every default was chosen by testing against hours of recorded sermons. Where accuracy and speed pull apart, accuracy wins.</p>
+  </div>
+  <div class="pillars">
+    <div class="pillar rv"><div class="kicker">Smart router <span class="badge">Only in Áron</span></div>
+      <h3>Quick for easy lines, careful for hard ones</h3>
+      <p>Most of a sermon is plain speech, and it goes up the moment it's heard. A fast AI check reads every line; the doubtful ones, about one in four, go to a stronger model to redo. A word that was probably misheard is fixed from the whole thought, and optional extra ears, other recognizers on the same audio, help with the hardest cases.</p></div>
+    <div class="pillar rv"><div class="kicker">Modular</div>
+      <h3>The best models, as they arrive</h3>
+      <p>Áron isn't tied to one company. It works with Soniox, Claude, GPT, Gemini, Grok and ElevenLabs, and new models are tested on real sermons as they launch and added when they earn it. You pick from a menu, and can switch in the middle of a service.</p></div>
+    <div class="pillar rv"><div class="kicker">Intelligent</div>
+      <h3>Understands how preachers talk</h3>
+      <p>Today's top models know idioms, regional words and the shape of a sermon. Áron gives them the lines just before, your church's glossary and its Scripture rules, so a figure of speech comes out as what it means, not word for word.</p></div>
+    <div class="pillar rv"><div class="kicker">Robust <span class="badge new">New in 3.0</span></div>
+      <h3>Built to last the whole service</h3>
+      <p>Áron 3 runs the service from its own server on your computer, not from a browser tab. Reloading the operator page is safe: what was on its way still reaches the wall. If the speech stream drops, it reconnects by itself, and it stops on its own after three hours without speech, so it can't run up a bill overnight.</p></div>
+  </div>
+  <p class="note">“Only in Áron”: none of the other church translation services we looked at advertised it, as of November 2026.</p>
+</div></section>
+
+<section id="byok" class="band"><div class="wrap">
+  <div class="sec-head rv">
+    <span class="kicker">BYOK: bring your own keys</span>
+    <h2><span class="phr">Your accounts.</span> <span class="phr">List prices.</span> <span class="phr">Nobody in between.</span></h2>
+    <p>Áron doesn't resell AI. Your church opens its own accounts with the providers it chooses and pastes their keys into Áron once. They bill you directly, at the price they charge everyone. We never see your keys, your audio or your bill.</p>
+  </div>
+  <div class="equation rv">
+    <div class="term"><div class="lbl">The software</div><div class="big">$0</div><p>Áron is free. No seats, no plans, no account with us.</p></div>
+    <div class="op" aria-hidden="true">+</div>
+    <div class="term"><div class="lbl">The models</div><div class="big">List price</div><p>Paid to Soniox, OpenAI, Anthropic, Google or ElevenLabs directly, by the hour or by the word.</p></div>
+    <div class="op" aria-hidden="true">=</div>
+    <div class="term result"><div class="lbl">Your Sunday</div><div class="big">≈ $0.15/hr</div><p>Live captions for the cost of the speech recognition. Add AI translation or a voice only if you want them.</p></div>
+  </div>
+  <div class="byok">
+    <div class="card keys rv">
+      <h3>Which keys do what</h3>
+      <div class="key"><b>Soniox</b><p>Hears 60 languages, translates among them and speaks them. The only key you need to start.</p><span class="need req">Required</span></div>
+      <div class="key"><b>OpenAI</b><p>GPT‑6 Sol and GPT‑6.1 Terra translate into up to 150 languages. Also turns on the Decision Router.</p><span class="need">Optional</span></div>
+      <div class="key"><b>Anthropic</b><p>Claude Haiku and Sonnet translators.</p><span class="need">Optional</span></div>
+      <div class="key"><b>Google</b><p>Gemini translators, and Gemini Live as an extra ear.</p><span class="need">Optional</span></div>
+      <div class="key"><b>xAI</b><p>Grok translators.</p><span class="need">Optional</span></div>
+      <div class="key"><b>ElevenLabs</b><p>More natural voices, in 85 languages.</p><span class="need">Optional</span></div>
+      <p class="fine">Keys live in one settings file, <code>.env</code>, on your church's computer. Add one later and its models join the menu.</p>
+    </div>
+    <div class="card why rv">
+      <h3>Why bring your own keys</h3>
+      <ul>
+        <li><b>No markup</b>You pay what the providers charge everyone, and only for what you use.</li>
+        <li><b>The strongest models</b>Pick any model in the menu, including the newest. No vendor trading quality for margin.</li>
+        <li><b>Nothing to cancel</b>No contract and no lock-in. The accounts stay yours.</li>
+        <li><b>Your data</b>Audio goes from your computer to the providers you pick, never through us.</li>
+        <li><b>Safe keys</b>Each key goes only to its own provider, and Áron answers only the computer it runs on.</li>
+        <li><b>Spending you can see</b>A running total in the corner of the screen. Most providers also let you prepay or set a monthly limit.</li>
+      </ul>
     </div>
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section id="cost"><div class="wrap">
   <div class="sec-head rv">
-    <h2>Built for a church service</h2>
+    <span class="kicker">Cost</span>
+    <h2>What an hour actually costs</h2>
+    <p>The providers' own list prices, per hour of speech. Songs and silence cost nothing when the music gate is on.</p>
   </div>
-  <div class="features">
-    <div class="feat rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-      <h3>Many languages in</h3><p>60 spoken languages are detected automatically and captioned in up to <a href="#languages">150 languages</a>. Bilingual services flip direction automatically.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M12 7v6M9 10h6"/></svg></div>
-      <h3>Knows Scripture</h3><p>It translates verses as Scripture and keeps names, books and references exactly as the preacher said them.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
-      <h3>Reverent on screen</h3><p>It catches mis-hears and uncouth expressions before they reach the wall. Strong Scripture language is still translated faithfully.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></div>
-      <h3>Spoken translation</h3><p>Optional voice output for headphones or a side room. It can even use the speaker's own voice, with their permission.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg></div>
-      <h3>Keep the service</h3><p>Download the translated audio, timed subtitles and a side-by-side transcript afterwards.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
-      <h3>Your keys, your data</h3><p>It runs on your church's computer. Audio goes only to the providers you choose. We never see it.</p></div>
+  <div class="card price rv">
+    <div class="row"><span>Áron software<small>Free forever, MIT licensed</small></span><span>$0.00</span></div>
+    <div class="row"><span>Soniox speech recognition, with its own translation<small>The only key you need to start</small></span><span>≈ $0.15 / hr</span></div>
+    <div class="row"><span>Decision Router, with GPT‑6 Sol redoing the doubtful lines<small>Optional · an OpenAI key</small></span><span>+ $0.60 / hr</span></div>
+    <div class="row"><span>Spoken translation in a Soniox voice<small>Optional · the same Soniox key</small></span><span>+ $0.70 / hr</span></div>
+    <div class="row total"><span><b>Captions, Router and voice</b></span><span>≈ $1.45 / hr</span></div>
   </div>
+  <p class="note">Or let Claude Haiku translate every line instead of the Router, for about $0.70 an hour. ElevenLabs voices cost more than Soniox's, and each extra ear adds $0.39 to $1.02 an hour. Estimates at list prices on October 10, 2026, at about 130 spoken words a minute. You're billed by the providers, not by us.</p>
+</div></section>
+
+<section id="compare" class="band"><div class="wrap">
+  <div class="sec-head rv">
+    <span class="kicker">Compare</span>
+    <h2>Áron and a typical paid service</h2>
+    <p>Paid church translation services are convenient. Here's what you trade for that convenience.</p>
+  </div>
+  <div class="card compare rv"><table>
+    <thead><tr><th scope="col"><span hidden>Topic</span></th><th scope="col" class="us">Áron</th><th scope="col">Typical paid service</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Software</th><td class="us">Free, MIT licensed</td><td class="them">Monthly subscription or per-minute fee</td></tr>
+      <tr><th scope="row">Model costs</th><td class="us">Paid to the providers at list price, from about $0.15 an hour</td><td class="them">Bundled into the fee, with the vendor's margin on top</td></tr>
+      <tr><th scope="row">Which models</th><td class="us">You choose, including the strongest, tested on sermons and added as they launch</td><td class="them">The vendor chooses, and often doesn't say which. On a flat fee, every stronger model eats into their margin.</td></tr>
+      <tr><th scope="row">Songs and prayer</th><td class="us">Can mute itself while the worship team plays, so nothing goes on the wall and nothing is billed</td><td class="them">Captions whatever it hears, songs included, unless someone pauses it</td></tr>
+      <tr><th scope="row">Spoken voice</th><td class="us">Live, in the preacher's own voice if they agree</td><td class="them">A stock AI voice. Where the preacher's voice is offered, it's a dubbed replay afterwards.</td></tr>
+      <tr><th scope="row">Your data</th><td class="us">Runs on your computer. Audio goes only to the providers you pick.</td><td class="them">Passes through the vendor's servers</td></tr>
+      <tr><th scope="row">Lock-in</th><td class="us">None. The keys and accounts are yours.</td><td class="them">Contract and account with the vendor</td></tr>
+      <tr><th scope="row">Support</th><td class="us">Quick start guide and GitHub. You run it yourself.</td><td class="them">A support team, and nothing to run</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">"Typical" means what we've seen across the market; individual services differ.</p>
 </div></section>
 
 <section id="languages"><div class="wrap">
   <div class="sec-head rv">
+    <span class="kicker">Languages</span>
     <h2>60 heard. 150 captioned. 88 spoken.</h2>
     <p>Áron understands a sermon in 60 languages and works out which one by itself. What it can put on screen, and say aloud, depends on the keys you add.</p>
   </div>
@@ -503,7 +437,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <tr><th scope="row">Zulu</th><td class="n">–</td><td class="y">✓</td></tr>
         </tbody>
       </table></div>
-      <p class="lang-note">✓ natural · ◐ understandable, word for word. We tested GPT‑6 Sol on a real sermon passage; Soniox's list is the provider's own. Other translators in Áron write fewer: Gemini 3.5 Flash Lite 126, Claude Haiku 4.5 62.</p>
+      <p class="lang-note">✓ natural · ◐ understandable, word for word. We tested GPT‑6 Sol on a real sermon passage; Soniox's list is the provider's own. Other translators in Áron write fewer: GPT‑6.1 Terra 145, Gemini 3.5 Flash Lite 126, Claude Haiku 4.5 62.</p>
     </div>
     <div class="lang-card rv">
       <h3>Spoken translation <span>88</span></h3>
@@ -607,158 +541,60 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </div></section>
 
-<section class="quality" id="why"><div class="wrap">
+<section id="start" class="band"><div class="wrap">
   <div class="sec-head rv">
-    <h2>Fast where it can be, careful where it counts</h2>
-    <p>Every default was chosen by testing against hours of recorded sermons. Where accuracy and speed pull apart, accuracy wins.</p>
+    <span class="kicker">Get started</span>
+    <h2>Running in about ten minutes</h2>
   </div>
-  <div class="pillars">
-    <div class="pillar rv"><div class="kicker">Smart router</div>
-      <h3>Quick for easy lines, careful for hard ones</h3>
-      <p>Most of a sermon is plain speech, and it goes up the moment it's heard. A quick AI check reads every line; the doubtful ones, about one in four, go to a stronger model to redo. You get speed on the easy lines and quality where it matters.</p></div>
-    <div class="pillar rv"><div class="kicker">Modular</div>
-      <h3>The best models, as they arrive</h3>
-      <p>Áron isn't tied to one company. It works with Soniox, Claude, GPT, Gemini, Grok and ElevenLabs, and new models are tested on real sermons as they launch and added when they earn it. You pick your preference from a menu. The accounts are yours, so there's no vendor lock-in.</p></div>
-    <div class="pillar rv"><div class="kicker">Intelligent</div>
-      <h3>Understands how preachers talk</h3>
-      <p>Today's top models know idioms, regional words and the shape of a sermon. Áron gives them the lines just before, your church's glossary and its Scripture rules, so a figure of speech comes out as what it means, not word for word.</p></div>
-    <div class="pillar rv"><div class="kicker">Robust</div>
-      <h3>Repairs what the microphone misheard</h3>
-      <p>Even the best speech recognition sometimes hears a wrong word that sounds right: a name, a feast day, a short word swallowed by the room. The translator reads the whole thought and fixes it from context. An optional second listener helps with the hardest cases.</p></div>
-  </div>
-  <div class="pillar latency rv"><div class="kicker">Low latency</div>
-    <h3>From the pulpit to the screen in seconds</h3>
-    <div class="figs">
-      <div><div class="big">2.3 s</div><p>typical, from a spoken word to the screen</p></div>
-      <div><div class="big">4 s</div><p>or less for 9 words in 10</p></div>
-    </div>
-    <p class="fine">Decision Router on, Claude Haiku translating, on a recorded service.</p>
-  </div>
-</div></section>
-
-<section id="further"><div class="wrap">
-  <div class="sec-head rv">
-    <h2>What you won't find elsewhere</h2>
-    <p>We looked at what other church translation services offer. These are things none of them advertise.</p>
-  </div>
-  <div class="features">
-    <div class="feat rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><path d="M3 3l18 18"/></svg></div>
-      <h3>Quiet for the songs</h3><p>Áron can hear when the worship team starts and mute itself, so no lyrics turn into prose on the wall and nothing is billed. When the preacher speaks again, the captions come back by themselves. An experimental mode does the same for communal prayer.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
-      <h3>Checks its own work</h3><p>Every line gets a quick second look from another AI model. When a word sounds misheard or the meaning is in doubt, a stronger model redoes the line. <a href="#why">How the router works</a>.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M17 8a4 4 0 0 1 0 6M20 5a8 8 0 0 1 0 12"/></svg></div>
-      <h3>The preacher's voice, live</h3><p>Other services read the translation in a stock voice, or offer the preacher's own voice in a dubbed replay hours later. Áron can speak it in the preacher's voice during the service, with their permission.</p></div>
-  </div>
-  <p class="note">Based on what other church translation services advertised in November 2026.</p>
-</div></section>
-
-<section id="compare"><div class="wrap">
-  <div class="sec-head rv">
-    <h2>How Áron compares</h2>
-    <p>Paid church translation services are convenient. Here's what you trade for that convenience.</p>
-  </div>
-  <div class="compare rv"><table>
-    <thead><tr><th></th><th class="us">Áron</th><th>Typical paid service</th></tr></thead>
-    <tbody>
-      <tr><th>Software</th><td class="us">Free, MIT licensed</td><td class="them">Monthly subscription or per-minute fee</td></tr>
-      <tr><th>Model costs</th><td class="us">Paid to the providers at list price, from about $0.15 an hour</td><td class="them">Bundled into the fee, with the vendor's margin on top</td></tr>
-      <tr><th>Which models</th><td class="us">You choose, including the strongest available</td><td class="them">The vendor chooses, and often doesn't say which. On a flat fee, every stronger model eats into their margin.</td></tr>
-      <tr><th>New models</th><td class="us">Tested on sermons and added as they launch</td><td class="them">Whenever the vendor upgrades</td></tr>
-      <tr><th>Songs and prayer</th><td class="us">Can mute itself while the worship team plays, so nothing goes on the wall and nothing is billed</td><td class="them">Captions whatever it hears, songs included, unless someone pauses it</td></tr>
-      <tr><th>Spoken voice</th><td class="us">Live, in the preacher's own voice if they agree</td><td class="them">A stock AI voice. Where the preacher's voice is offered, it's a dubbed replay afterwards.</td></tr>
-      <tr><th>Sermon-aware</th><td class="us">Scripture rules, church glossary, idioms, reverent wording</td><td class="them">Usually general-purpose translation</td></tr>
-      <tr><th>Your data</th><td class="us">Runs on your computer. Audio goes only to the providers you pick.</td><td class="them">Passes through the vendor's servers</td></tr>
-      <tr><th>Lock-in</th><td class="us">None. The keys and accounts are yours.</td><td class="them">Contract and account with the vendor</td></tr>
-      <tr><th>Support</th><td class="us">Quick start guide and GitHub. You run it yourself.</td><td class="them">A support team, and nothing to run</td></tr>
-    </tbody>
-  </table></div>
-  <p class="note">"Typical" means what we've seen across the market; individual services differ.</p>
-</div></section>
-
-<section id="cost"><div class="wrap">
-  <div class="sec-head rv">
-    <h2>What an hour actually costs</h2>
-    <p>These are the providers' own list prices, paid to them directly. Áron shows a running total in the corner while you use it.</p>
-  </div>
-  <div class="price rv">
-    <div class="row"><span>Áron software<small>Free forever, MIT licensed</small></span><span>$0.00</span></div>
-    <div class="row"><span>Soniox speech recognition + its own translation<small>The only key you need to start</small></span><span>~$0.15 / hr</span></div>
-    <div class="row"><span>Decision Router: a fast AI check on every line<small>Optional · GPT-6 Luna spots likely mis-hears</small></span><span>a few cents / hr</span></div>
-    <div class="row"><span>Claude Haiku retranslating the doubtful lines<small>Optional · priced as if it translated every line</small></span><span>up to ~$0.70 / hr</span></div>
-    <div class="row"><span>Spoken translation<small>Optional · Soniox voice</small></span><span>~$0.70 / hr</span></div>
-    <div class="row total"><span><b>Everything on</b></span><span>≈ $1.60 / hr</span></div>
-  </div>
-  <p class="note">Per hour of speech, at the providers' published rates as of October 2026. Songs and silence cost nothing. You're billed by the providers, not by us.</p>
-</div></section>
-
-<section id="how"><div class="wrap">
-  <div class="sec-head rv"><h2>Running in five minutes</h2></div>
   <div class="steps">
-    <div class="step rv"><h3>Download</h3><p>The <b>Download</b> button gets <code>church-translate.exe</code>. Put it in its own folder; there's nothing to install. On Linux, get the <a href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate-linux-x86_64.tar.gz" download>Linux download</a> (or the <a href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate-linux-arm64.tar.gz" download>Raspberry Pi one</a>), unpack it and run <code>./church-translate</code> in a terminal; it asks for your key the first time. A <a href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/default.env.example">sample settings file</a> lists every option.</p></div>
-    <div class="step rv"><h3>Add one key</h3><p>Create a free Soniox account, paste the key into <code>.env</code>, and you're set. Add other keys later if you like.</p></div>
-    <div class="step rv"><h3>Press Start</h3><p>Double-click the app, pick your congregation's language and click <b>Start listening</b>.</p></div>
+    <div class="step rv"><h3>Get a Soniox key</h3><p>Open an account at <a href="https://console.soniox.com">console.soniox.com</a>, add a payment method and create an API key. Keep it private, like a password.</p></div>
+    <div class="step rv"><h3>Download and paste it in</h3><p>Put <code>church-translate.exe</code> in a folder of its own and double-click it; there's nothing to install. The first time, it opens its settings file in Notepad: paste the key after <code>SONIOX_API_KEY=</code> and save.</p><p>On Linux, unpack the <a href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate-linux-x86_64.tar.gz" download>Linux download</a> (or the <a href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate-linux-arm64.tar.gz" download>Raspberry Pi one</a>) and run <code>./church-translate</code>; it asks for the key in the terminal.</p></div>
+    <div class="step rv"><h3>Press Start</h3><p>Your browser opens Áron. Pick the language to translate into and click <b>Start listening</b>. <b>Project</b> opens the caption window for the big screen.</p></div>
   </div>
+  <div class="tip rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg></span><p><b>Projector or ProPresenter on another computer?</b> Add <code>CT_LAN=1</code> to the settings file: Áron 3 answers only the computer it runs on until you do. The <a href="https://github.com/seekeroftruth27/aron-translate/blob/main/QUICKSTART.md">quick start guide</a> covers the rest, from ProPresenter to phones, and the <a href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/default.env.example">sample settings file</a> lists every option.</p></div>
 </div></section>
 
 <section id="faq"><div class="wrap">
-  <div class="sec-head rv"><h2>Questions churches ask</h2></div>
+  <div class="sec-head rv">
+    <span class="kicker">FAQ</span>
+    <h2>Questions churches ask</h2>
+    <p>New to live translation? Our <a href="live-church-translation/">guide to live church translation</a> explains how it works, what you need and what it costs.</p>
+  </div>
   <div class="faq">
-    <details class="rv"><summary>Is Áron really free?</summary><p>Yes. The software is free and MIT licensed. You only pay the speech and AI providers for what you use, at their own published prices, and you're billed by them directly. Most churches start with a single Soniox key at about $0.15 per hour of speech.</p></details>
-    <details class="rv"><summary>What languages does it translate?</summary><p>It recognizes 60 spoken languages automatically and captions into all 60 with Soniox alone, and up to 150 with GPT‑6 Sol, from Spanish and Korean to Karen, Hmong and Amharic. The <a href="#languages">full tables</a> list them, and which can also be spoken. For a bilingual service it switches direction by itself when the speaker changes language.</p></details>
-    <details class="rv"><summary>Does it work with ProPresenter?</summary><p>Yes. Point a ProPresenter web object at Áron's caption strip, or let Áron send the live translation into a ProPresenter message. There's also a plain full-screen caption page for any projector.</p></details>
-    <details class="rv"><summary>Can people follow on their phones?</summary><p>Yes. Áron can stream captions, and optionally the spoken translation, to a page on your church's website. Put a QR code in the bulletin and people read along in the room or from home.</p></details>
-    <details class="rv"><summary>Does it translate the worship songs?</summary><p>No, and on purpose. A song translated line by line reads as clumsy prose, and it's billed like speech. Turn on <b>Gate music</b> and Áron mutes itself when the music starts and comes back when the preacher speaks. You can also mute and unmute it with one click.</p></details>
+    <details class="rv"><summary>Is Áron really free?</summary><p>Yes. The software is free and MIT licensed: no account with us, no plan, no seats. You pay only the speech and AI providers for what you use, at their published prices, and they bill you directly. Most churches start with one Soniox key, at about $0.15 an hour of speech.</p></details>
+    <details class="rv"><summary>What does “bring your own keys” mean for us?</summary><p>An API key is a long password a provider gives you when you open an account. You paste it into Áron once, and Áron uses that provider on your account. You need one key to start, from Soniox; others add stronger translation or more natural voices. See <a href="#byok">which keys do what</a>.</p></details>
+    <details class="rv"><summary>Are our keys, audio and recordings safe?</summary><p>Your keys stay in a settings file on your church's computer, and each goes only to its own provider. Audio goes from that computer straight to the providers you picked, and recordings and transcripts are saved in a folder beside the app. Áron answers only the computer it runs on, so nobody else on your network can read the transcript or spend your keys. Nothing comes to us.</p></details>
+    <details class="rv"><summary>What languages does it translate?</summary><p>It hears 60 spoken languages and works out which one by itself. With Soniox alone it captions into those 60; with GPT‑6 Sol, up to 150, from Spanish and Korean to Karen, Hmong and Amharic. 88 can also be spoken aloud. The <a href="#languages">full tables</a> list them. In a bilingual service it switches direction by itself when the speaker changes language.</p></details>
+    <details class="rv"><summary>Does it work with ProPresenter?</summary><p>Yes. Point a ProPresenter web object at Áron's caption strip, or let Áron send the live translation into a ProPresenter message. If ProPresenter runs on another computer, add <code>CT_LAN=1</code> to Áron's settings file. There's also a plain full-screen caption page for any projector.</p></details>
+    <details class="rv"><summary>Can people follow on their phones, or in headphones?</summary><p>Yes. Áron can stream the captions, and the spoken translation, to a page on your church's website: put a QR code in the bulletin and people read along in the room or from home. For headphones, send the voice to a sound card that feeds your assistive-listening system.</p></details>
+    <details class="rv"><summary>Does it translate the worship songs?</summary><p>No, and on purpose. A song translated line by line reads as clumsy prose, and it's billed like speech. With <b>Gate music</b> on, Áron mutes itself when the music starts and comes back when the preacher speaks. You can also mute and unmute it with one click.</p></details>
     <details class="rv"><summary>Can it caption our YouTube livestream?</summary><p>Yes. YouTube's own live captions are English only, so a service in another language normally has none. Áron can post its live translation to your stream as captions, timed to the words, in the language you choose.</p></details>
-    <details class="rv"><summary>What do we need to run it?</summary><p>A Windows 10 or 11 computer, or a Linux PC or Raspberry Pi 4/5, with an internet connection and an audio feed from your sound desk or a microphone. All the heavy work runs in the cloud, so you don't need a powerful machine or any special hardware.</p></details>
+    <details class="rv"><summary>What do we need to run it?</summary><p>A Windows 10 or 11 computer, or a Linux PC or Raspberry Pi 4/5, with an internet connection and an audio feed from your sound desk or a microphone. The heavy work runs in the cloud, so you don't need a powerful machine or any special hardware.</p></details>
+    <details class="rv"><summary>What if someone reloads or closes the operator page?</summary><p>Reloading is safe: what was on its way still reaches the screens, and the page takes the service up again. Closed, it stops listening until the page is opened again, because the page is the microphone. Open it within 20 minutes and the transcript comes back and the service carries on as the same one.</p></details>
+    <details class="rv"><summary>What's new in Áron 3?</summary><p>Áron 3.0, released December 1, 2026, runs the service from its own server on your computer instead of from the browser page. Reloading the operator page is safe, every screen gets its captions on a queue of its own, a setting changed in one window shows in all of them, and Áron answers only the computer it runs on. In a blind comparison on a real sermon it translated as well as the version before. <a href="https://github.com/seekeroftruth27/aron-translate/releases/tag/v3.0.0">Release notes</a>.</p></details>
     <details class="rv"><summary>How is this different from paid church translation services?</summary><p>Many paid services are built on the same kind of cloud speech and AI models and charge a subscription or per-minute rate on top. Áron lets you use the best models directly, at their own price, with nobody in between. <a href="#compare">See the comparison</a>.</p></details>
   </div>
 </div></section>
 
-<section id="github"><div class="wrap">
-  <div class="sec-head rv"><h2>Áron is open source</h2>
-    <p>The full source code is on GitHub under the MIT licence. Read how it works, run it from source, or send a fix or a new feature; contributions are welcome. You'll also find every release and what changed in it, the quick start guide, and the relay that puts captions on your website. Star the repository to hear about new versions, or open an issue to tell us what your church needs.</p></div>
-  <div class="ctas rv">
-    <a class="btn ghost" href="https://github.com/seekeroftruth27/aron-translate/tree/source">Browse the source</a>
-    <a class="btn ghost" href="https://github.com/seekeroftruth27/aron-translate">Visit Áron on GitHub</a>
-    <a class="btn ghost" href="https://github.com/seekeroftruth27/aron-translate/releases">See what's new</a>
-  </div>
-</div></section>
-
-<div class="closing"><div class="wrap rv">
+<section class="closing" id="download"><div class="wrap rv">
   <blockquote>Let everyone in the room hear the sermon.</blockquote>
   <cite>Free for every church, in every language.</cite>
   <div class="ctas">
-    <a class="btn primary" href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate.exe" download>Download Áron, free</a>
+    <a class="btn primary" href="https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>Download Áron, free</a>
     <a class="btn ghost" href="https://github.com/seekeroftruth27/aron-translate/blob/main/QUICKSTART.md">Read the quick start</a>
   </div>
-</div></div>
+  <p class="oss">Áron is open source under the MIT licence. <a href="https://github.com/seekeroftruth27/aron-translate/tree/source">Read the code</a>, see <a href="https://github.com/seekeroftruth27/aron-translate/releases">what changed in each release</a>, or <a href="https://github.com/seekeroftruth27/aron-translate/issues">open an issue</a> to tell us what your church needs. Contributions are welcome.</p>
+</div></section>
+
+</main>
 
 <footer><div class="wrap">
-  <span>Áron (Aron) · free, open-source church translation software · MIT licensed</span>
-  <a href="https://github.com/seekeroftruth27/aron-translate">github.com/seekeroftruth27/aron-translate</a>
+  <span>Áron (Aron) · free, open-source live church translation · MIT licensed · version <span data-rel="tag">3.0.0</span></span>
+  <div class="flinks">
+    <a href="live-church-translation/">Live church translation guide</a>
+    <a href="https://github.com/seekeroftruth27/aron-translate/releases">Releases</a>
+    <a href="https://github.com/seekeroftruth27/aron-translate">GitHub</a>
+  </div>
 </div></footer>
-
-<script>
-const nav = document.getElementById('nav');
-addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 8), {passive: true});
-const io = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-}), {threshold: .12});
-document.querySelectorAll('.rv').forEach(el => io.observe(el));
-const tabs = [...document.querySelectorAll('.langtabs button')], shots = [...document.querySelectorAll('.shots img')];
-let cur = 0, auto = setInterval(() => show((cur + 1) % shots.length), 4500);
-function show(i) {
-  cur = i;
-  shots.forEach((im, k) => im.classList.toggle('on', k === i));
-  tabs.forEach((b, k) => b.setAttribute('aria-selected', k === i));
-}
-tabs.forEach(b => b.addEventListener('click', () => { clearInterval(auto); show(+b.dataset.i); }));
-if (matchMedia('(prefers-reduced-motion: reduce)').matches) clearInterval(auto);
-document.querySelectorAll('.lang-find').forEach(f => f.addEventListener('input', () => {
-  const q = f.value.trim().toLowerCase();
-  f.nextElementSibling.querySelectorAll('tbody tr').forEach(tr =>
-    tr.hidden = !!q && !tr.firstElementChild.textContent.toLowerCase().includes(q));
-}));
-</script>
 </body>
 </html>
