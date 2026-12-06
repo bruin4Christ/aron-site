@@ -1,0 +1,22 @@
+# Áron
+
+> Áron (also written Aron) is free, open-source software for live church translation. It captions a sermon live, from 60 spoken languages into up to 150, on the projector, in ProPresenter, on phones and on YouTube, and can speak the translation aloud. Churches bring their own API keys (BYOK) and pay the speech and AI providers directly, at list price, from about $0.15 an hour.
+
+- Software: free, MIT licensed. Version 3.0, released December 1, 2026. Windows 10 and 11, Linux (x86_64) and Raspberry Pi 4/5 (arm64).
+- Bring your own keys: one Soniox key is all a church needs to start (speech recognition, translation and a spoken voice). Optional keys: OpenAI (GPT-6 Sol and GPT-6.1 Terra translators, and the Decision Router), Anthropic (Claude Haiku and Sonnet), Google (Gemini), xAI (Grok), ElevenLabs (voices). There is no subscription and no markup.
+- Speed: a typical word reaches the screen 2.3 seconds after it is spoken, and 9 words in 10 within 4 seconds (measured on a recorded service with the Decision Router on and Claude Haiku translating).
+- Cost at the providers' list prices: about $0.15 an hour for captions with Soniox alone; about $1.45 an hour with the Decision Router (GPT-6 Sol redoing doubtful lines) and a Soniox voice.
+- Made for church: mutes itself for worship songs (and, experimentally, communal prayer); follows Scripture rules and the church's glossary; switches direction by itself in a bilingual service; can speak the translation live in the preacher's own voice, with their permission.
+- Privacy: it runs on the church's own computer. Audio goes only to the providers the church picks, and the keys stay in a settings file on that computer.
+
+## Pages
+
+- [Áron home page](https://arontranslate.com/): features, bring your own keys, costs, languages, setup and FAQ
+- [Live church translation guide](https://arontranslate.com/live-church-translation/): how live translation works in a church service, what you need, what it costs, accuracy, and languages
+
+## Software
+
+- [Download for Windows](https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate.exe)
+- [Releases and what changed in each](https://github.com/seekeroftruth27/aron-translate/releases)
+- [Quick start guide](https://github.com/seekeroftruth27/aron-translate/blob/main/QUICKSTART.md)
+- [Source code](https://github.com/seekeroftruth27/aron-translate/tree/source)
