@@ -66,4 +66,22 @@
       })
       .catch(() => {});
   }
+
+  // The pre-release row follows the newest pre-release; hidden when there is none.
+  const pre = document.getElementById('pre-row');
+  if (pre) {
+    fetch('https://api.github.com/repos/seekeroftruth27/aron-translate/releases?per_page=10', {headers: {Accept: 'application/vnd.github+json'}})
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(list => {
+        const p = Array.isArray(list) && list.find(r => r.prerelease && !r.draft);
+        if (!p) { pre.hidden = true; return; }
+        pre.querySelectorAll('[data-rel="pre"]').forEach(el => { el.textContent = p.tag_name.replace(/^v/, ''); el.href = p.html_url; });
+        const d = new Date(p.published_at);
+        pre.querySelectorAll('[data-rel="pre-date"]').forEach(el => {
+          el.dateTime = p.published_at.slice(0, 10);
+          el.textContent = d.toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC'});
+        });
+      })
+      .catch(() => {});
+  }
 })();
