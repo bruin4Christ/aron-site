@@ -7,6 +7,7 @@
 - Speed: a typical word reaches the screen 2.3 seconds after it is spoken, and 9 words in 10 within 4 seconds (measured on a recorded service with the Decision Router on and Claude Haiku translating).
 - Cost at the providers' list prices: about $0.15 an hour for captions with Soniox alone; about $1.45 an hour with the Decision Router (GPT-6 Sol redoing doubtful lines) and a Soniox voice.
 - Made for church: mutes itself for worship songs (and, experimentally, communal prayer); follows Scripture rules and the church's glossary; switches direction by itself in a bilingual service; can speak the translation live in the preacher's own voice, with their permission.
+- System requirements (measured on a Raspberry Pi 5 during a recorded sermon): about 0.7 GB of memory (4 GB of RAM is enough), about a quarter of one processor core, about 1 Mbit/s upload and 0.25 Mbit/s download for captions in one language with a spoken voice, and about 0.8 Mbit/s more upload for each extra caption language.
 - Privacy: it runs on the church's own computer. Audio goes only to the providers the church picks, and the keys stay in a settings file on that computer.
 
 ## Pages
