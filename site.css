@@ -243,6 +243,10 @@ code{font:13.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background
 .faq summary::after{content:"+";position:absolute;right:0;top:12px;font-size:22px;color:var(--gold);transition:transform .2s}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{color:var(--mute);font-size:15px;padding:0 0 18px}
+.faq .reqs{list-style:none;margin:-6px 0 0;padding:0 0 12px;display:grid;gap:10px}
+.faq .reqs li{color:var(--mute);font-size:15px;line-height:1.5}
+.faq .reqs b{display:block;color:var(--ink,inherit);font-weight:600}
+.faq details p.fine{font-size:13px;opacity:.85}
 
 /* closing */
 .closing{text-align:center;padding:100px 0 84px}
