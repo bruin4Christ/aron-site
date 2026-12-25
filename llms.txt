@@ -17,7 +17,7 @@
 
 ## Software
 
-- [Download for Windows](https://github.com/seekeroftruth27/aron-translate/releases/latest/download/church-translate.exe)
+- [Download for Windows, Linux and Raspberry Pi](https://github.com/seekeroftruth27/aron-translate/releases/latest): the Windows program is the `.exe`
 - [Releases and what changed in each](https://github.com/seekeroftruth27/aron-translate/releases)
 - [Quick start guide](https://github.com/seekeroftruth27/aron-translate/blob/main/QUICKSTART.md)
 - [Source code](https://github.com/seekeroftruth27/aron-translate/tree/source)

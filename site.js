@@ -50,12 +50,19 @@
       tr.hidden = !!q && !tr.firstElementChild.textContent.toLowerCase().includes(q));
   }));
 
-  // The version line follows the latest release; the HTML holds the fallback.
+  // The version line follows the latest release, and the download buttons give its files. Those are
+  // named for their version (aron-3.2.0.exe), so a button says how its file's name ends. The HTML
+  // holds the fallback: the last version known, and the release's own page.
   const tag = document.querySelectorAll('[data-rel="tag"]'), date = document.querySelectorAll('[data-rel="date"]');
-  if (tag.length || date.length) {
+  const gets = document.querySelectorAll('a[data-get]');
+  if (tag.length || date.length || gets.length) {
     fetch('https://api.github.com/repos/seekeroftruth27/aron-translate/releases/latest', {headers: {Accept: 'application/vnd.github+json'}})
       .then(r => r.ok ? r.json() : Promise.reject(r.status))
       .then(rel => {
+        gets.forEach(a => {
+          const file = (rel.assets || []).find(f => f.name.endsWith(a.dataset.get));
+          if (file) a.href = file.browser_download_url;
+        });
         if (!rel.tag_name || !rel.published_at) return;
         tag.forEach(el => el.textContent = rel.tag_name.replace(/^v/, ''));
         const d = new Date(rel.published_at);
